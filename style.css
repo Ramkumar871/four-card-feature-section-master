@@ -1,0 +1,124 @@
+body {
+    background-color: rgb(246, 247, 248);
+    overflow: hidden;
+}
+
+#t1 {
+    font-family: 'Poppins';
+    font-size: 25px;
+    font-weight: 200;
+    opacity: 60%;
+    
+    
+}
+
+#t2 {
+    font-family: 'Poppins';
+    font-size: 25px;
+    font-weight: 600;
+}
+
+#t3 {
+    font-family: 'Poppins';
+    font-size: 10px;
+    font-weight: 400;
+    position: relative;
+    right: 0.5cm;
+    opacity: 80%;
+}
+
+
+.t1 {
+    position: relative;
+    top: 0.2cm;
+    justify-self: center;
+}
+
+.box1 {
+    width: 7cm;
+    height: 4.8cm;
+    border-radius: 5px;
+}
+
+article>pre:nth-child(1) {
+    position: relative;
+    top: 3.64cm;
+    left: 5.5cm;
+    border-top: 4px solid hsl(180, 62%, 55%);
+    background-color: hsl(0, 0%, 100%);
+    font-family: 'Poppins';
+    font-size: 18px;
+}
+
+article>pre:nth-child(2) {
+    position: relative;
+    justify-self: center;
+    bottom: 5cm;
+    border-top: 4px solid hsl(0, 78%, 62%);
+    background-color: hsl(0, 0%, 100%);
+    font-family: 'Poppins';
+    font-size: 18px;
+}
+
+article>pre:nth-child(3) {
+    position: relative;
+    justify-self: center;
+    bottom: 5cm;
+    border-top: 4px solid hsl(34, 97%, 64%);
+    background-color: hsl(0, 0%, 100%);
+    font-family: 'Poppins';
+    font-size: 18px;
+}
+
+article>pre:nth-child(4) {
+    position: relative;
+    justify-self: end;
+    bottom: 12.5cm;
+    right: 5.5cm;
+    border-top: 4px solid hsl(212, 86%, 64%);
+    background-color: hsl(0, 0%, 100%);
+    font-family: 'Poppins';
+    font-size: 18px;
+}
+.box1>span>h5{
+    font-weight:500;
+    position: relative;
+    left: 0.5cm;
+}
+#b1{
+    font-family: 'Poppins';
+    font-size: 10px;
+    position: relative;
+    bottom: 3.4cm;
+    right: 0.19cm;
+    line-height: 0.4cm;
+}
+#b2{
+    font-family: 'Poppins';
+    font-size: 10px;
+    position: relative;
+    bottom: 3.4cm;
+    right: 0.19cm;
+    line-height: 0.4cm;
+}
+#b3{
+    font-family: 'Poppins';
+    font-size: 10px;
+    position: relative;
+    bottom: 3.4cm;
+    right: 0.09cm;
+    line-height: 0.4cm;
+}
+#b4{
+    font-family: 'Poppins';
+    font-size: 10px;
+    position: relative;
+    bottom: 3.4cm;
+    right: 0.02cm;
+    line-height: 0.4cm;
+}
+img{
+    position: relative;
+    left: 4.7cm;
+    bottom: 0.6cm;
+}
